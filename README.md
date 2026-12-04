@@ -1,79 +1,75 @@
-# DSC180A-Checkpoint
-This is a temporary repository until I can get access to the main one by Dr Chi. I created this so that I could submit the assignment on time.
 
-# Improving Relationship Exercises: Exponential and Gamma Distributions
+# DSC 180A — Probability Education Through Simulation and Visualization
 
 ## Project Overview
 
-This project is part of my DSC 180 Capstone Quarter 1 Project at UC San Diego. The goal is to improve an existing Jupyter notebook called *Relationship Exercises*, which introduces students to the relationship between Exponential and Gamma probability distributions.
+This project investigates how simulation-based visualizations can support students' understanding of probability distributions. The project focuses on the relationship between Exponential and Gamma distributions and extends these concepts through the Poisson Process.
 
-The original notebook focuses on generating random variables, comparing probability distributions, and investigating the memoryless property through Python simulations.
+The goal is to improve existing instructional notebooks by incorporating real-world applications, parameter exploration, simulations, and visual interpretation exercises.
 
-My goal is to improve the notebook by making the exercises more interactive, providing clearer instructions, introducing real-world examples, and encouraging students to interpret their results rather than only complete calculations.
+## Author
 
-## Project Objectives
+- Edmond Yang
+- University of California, San Diego
+- Mentor: Dr. Peter Chi
+- Course: DSC 180A
+- Quarter: Fall 2026
 
-The main objectives of this project are to:
+## Repository Contents
 
-- Improve the clarity and organization of the existing exercises.
-- Introduce additional visualizations to demonstrate statistical relationships.
-- Add real-world scenarios to connect mathematical concepts to practical applications.
-- Encourage students to predict and explain simulation results.
-- Make the notebook reproducible so others can run the exercises and obtain comparable results.
+| File | Description |
+|---|---|
+| Relationship_Exercises.ipynb | Exercises exploring Exponential and Gamma distributions, waiting times, parameter effects, and memorylessness. |
+| PoissonProcess_Visualization_Exercises.ipynb | Exercises exploring event arrivals, stationary increments, independent increments, and relationships between probability distributions. |
+| requirements.txt | Python dependencies required to run the notebooks. |
 
-## Proposed Notebook Improvements
+## Installation
 
-I developed three additional exercises that build on the original notebook.
+Clone the repository:
 
-Q1.3 - Real-World Applications | Demonstrate how Exponential and Gamma distributions model customer waiting times. 
-Q1.4 - Interactive Parameter Exploration | Allow students to observe how changing λ and r affects distribution shapes. 
-Q2.4 - Visualizing the Memoryless Property | Use graphs to compare conditional probabilities for Exponential and Gamma distributions. 
+```bash
+git clone https://github.com/edmondjy/DSC180A-Checkpoint.git
+cd DSC180A-Checkpoint
+```
 
-I also identified improvements to existing exercises, including clarifying instructions, correcting inconsistent variable names, and improving visualization requirements.
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open the desired notebook and execute the simulation cells in order. Complete any unfinished student exercise cells before running dependent cells.
 
 ## Data
 
-This project uses simulated data rather than an external dataset.
+This project uses simulated data generated from probability distributions rather than an external dataset.
 
-The data consist of randomly generated samples from Exponential and Gamma probability distributions using Python.
+Random seeds are provided in the visualization exercises to support reproducibility.
 
-These simulations allow students to compare theoretical results with simulated observations and explore how changing distribution parameters affects waiting times.
+## Quarter 1 Contributions
 
-No external dataset is required for the newly proposed exercises.
+- Developed real-world probability application exercises.
+- Added visualizations for Exponential and Gamma distributions.
+- Explored the effects of rate and shape parameters.
+- Added visual comparisons of the memoryless property.
+- Developed additional Poisson Process visualization exercises.
+- Connected continuous waiting times with discrete event counts.
+- Investigated the educational use of simulation-based probability exercises.
 
-The original notebook may reference additional course-provided files or grading utilities. These must be included separately if required to execute the original assignment in full.
+## Quarter 2 Research Direction
 
-## Software Dependencies
+Future work will investigate potential misalignment between students' computational performance and their conceptual understanding of probability distributions.
 
-The project uses Python and Jupyter Notebook.
+Student performance data have not yet been analyzed.
 
-The main Python libraries are:
+## Original Materials
 
-- NumPy
-- SciPy
-- Matplotlib
-- ipywidgets 
-- JupyterLab
+This project builds upon existing probability education materials from Dr. Peter Chi and course contributors:
 
-These dependencies should be listed in a `requirements.txt` file.
-
-
-### Reproduce the results
-
-The exercises generate random samples using NumPy and compare simulated results with theoretical statistical relationships.
-
-For example, the expected value of a Gamma distribution with shape r and rate λ is:
-
-\[
-E[X] = \frac{r}{\lambda}
-\]
-
-Simulation results should be approximately equal to theoretical values. Small differences may occur because the samples are randomly generated.
-
-Where random seeds are specified, the same software environment and seed can be used to reproduce the same simulation results.
-
-
-
-
-
-
+https://github.com/peterbchi/codingprobsim25_for26work
